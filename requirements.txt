@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+streamlit
+pdfplumber
+chardet
+openpyxl
+scikit-learn
+statsmodels
+reportlab
+
+

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual env
+.venv/
+venv/
+
+# IDE/OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Data/outputs
+output/
+data/*.csv
+data/*.xlsx
+data/*.pdf
+!data/sample.csv
+
+# Streamlit
+.streamlit/secrets.toml
